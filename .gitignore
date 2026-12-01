@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/session_ids.txt
+results/pilot_*
+results/smoke_*
